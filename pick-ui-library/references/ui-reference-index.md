@@ -12,6 +12,7 @@ Use the [component inventories](#component-inventories) to browse the names docu
 | Animate UI | [Animate UI skill instructions](https://github.com/imskyleen/animate-ui/tree/main/skills/animate-ui) | Upstream workflow for selecting and integrating Animate UI components. |
 | Arc UI | [Arc UI catalog](https://uiarc.dev/) | [Component inventory](#arc-ui) covering React primitives, charts, dashboard blocks and app patterns. |
 | Arc UI | [Arc UI Onboarding Checklist](https://uiarc.dev/components/onboarding-checklist) | Free React/shadcn workspace setup card with progress, expandable tasks, async actions and a hide control. Check the current license before reusing source. |
+| Awesome DESIGN.md | [DESIGN.md collection](https://github.com/VoltAgent/awesome-design-md) | Reference files for typography, color, spacing and design-system decisions. |
 | Baobun Studio | [Agents Guidelines](https://baobun.studio/demo/agents/guidelines) | Design reference for agent interfaces. Consult the relevant guidance on the source. |
 | Bencho | [Bencho catalog](https://bencho.dev/) | [React interaction previews](#bencho) for gauges, charts, navigation, toolbars and panels. |
 | beUI Pro | [beUI Pro catalog](https://pro.beui.dev/components) | Paid previews for chat composers, tool approvals, voice agents, agent plans and dashboards. |
@@ -428,7 +429,7 @@ Public catalog snapshot checked on 18 November 2026. Component families are list
 
 ### React Bits
 
-219 entries. Names from the [upstream source catalog](https://github.com/DavidHDev/react-bits/tree/main/src/content). Alternate code and styling variants are counted once.
+219 entries. Names from the [upstream source catalog](https://github.com/DavidHDev/react-bits/tree/main/src/content). Alternate code and styling variants are counted once. See the official [registry installation](https://reactbits.dev/get-started/installation) and [shadcn MCP setup](https://reactbits.dev/get-started/mcp).
 
 - `AccordionGallery`, `AcidSquares`, `AeroShards`, `AnimatedContent`, `AnimatedList`
 - `Antigravity`, `ASCIIText`, `Aurora`, `Balatro`, `Ballpit`

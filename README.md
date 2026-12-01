@@ -37,6 +37,9 @@ Verify with `/skills` in a Claude Code session, or just `ls ~/.claude/skills`.
 | `grill-me` | Start a questioning session to examine a plan or design. Uses `grilling`. From Matt Pocock’s skills; MIT license. |
 | `grilling` | Ask questions in rounds to resolve decisions and their dependencies. From Matt Pocock’s skills; MIT license. |
 | `impeccable` | Design, critique, and refine frontend interfaces; Apache-2.0. |
+| [`awwwards`](awwwards/SKILL.md) | Build and verify creative websites with a browser QA pass. From [juliobsz/skills](https://github.com/juliobsz/skills), MIT. |
+| [`jury`](jury/SKILL.md) | Score a live URL or local build using browser evidence and an Awwwards-style rubric. From [juliobsz/skills](https://github.com/juliobsz/skills), MIT. |
+| [`oil-motion`](oil-motion/SKILL.md) | Turn video or frame sequences into scroll-, gesture-, or state-driven web motion. From [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion), MIT. |
 | `elephant-goldfish-model` | Draft software designs and review documents with independent agents; Apache-2.0. |
 | `pick-ui-library` | Choose a UI library with minimal dependency churn; MIT license. |
 | `mythical-agent-month` | Estimate AI-assisted software work, agent runtime, review effort, and calendar delays. From [MedAdemBHA](https://github.com/MedAdemBHA/mythical-agent-month), MIT. |
@@ -109,6 +112,8 @@ Then commit and push; `git pull` on the other machines.
 - Keep credentials, tokens, key files, and personal data out of the repository.
 
 ## UI and design workflows
+
+Browse the [Claude Code design resources](design-resources.md) for the video walkthrough, bundled skills, and upstream setup for frontend design, motion, and Blender workflows.
 
 - `impeccable`: complete standalone distribution with command-specific references. Its launcher can download the pinned engine on first use; importing into this library does not run it or install hooks. The upstream workflow already loads references by command.
 - `unslop`: updated existing import; use it for a focused UI cleanup. Attribution and license remain bundled.
